@@ -9,9 +9,9 @@
   "keywords": [],
   "type": "commonjs",
   "dependencies": {
-    "@future-agi/omega": "^1.4.2",
-    "@future-agi/omega-core": "^1.4.2",
-    "@future-agi/omega-memory": "^1.4.2",
-    "@future-agi/omega-sdk": "^1.4.2"
+    "@future-agi/omega": "^1.5.0",
+    "@future-agi/omega-core": "^1.5.0",
+    "@future-agi/omega-memory": "^1.5.0",
+    "@future-agi/omega-sdk": "^1.5.0"
   }
 }
